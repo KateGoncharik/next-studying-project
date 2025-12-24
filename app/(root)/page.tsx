@@ -1,3 +1,4 @@
+import Hello2 from '../components/helllo2';
 import Hello from '../components/hello';
 
 export default function Home() {
@@ -5,6 +6,7 @@ export default function Home() {
   return (
     <>
       AA1A <Hello />
+      <Hello2 />
     </>
   );
 }
