@@ -18,7 +18,7 @@ const Hello = () => {
       Meeyouw
       {res &&
         res.map((album) => {
-          return <>{album.title}</>;
+          return <div key={album.id}>{album.title}</div>;
         })}
     </>
   );
